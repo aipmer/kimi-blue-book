@@ -4,8 +4,8 @@
 
 [在线沉浸阅读 (book.pmer.cn/kimi/)](https://book.pmer.cn/kimi/) | [下载中文版 PDF](./kimi_blue_book_zh.pdf) | [Download English PDF](./kimi_blue_book_en.pdf) | [AI 协作规则生成器](https://book.pmer.cn/generator) | [English Version](#english-version)
 
-> **版本 v1.0.0 · 资料核对至 2026 年 11 月 26 日**  
-> 聚焦百万字中文与专业文档深读、高性价比开源私有化部署，涵盖 Kimi K3.1 Pro、Kimi Code（CLI/Web/ACP 跨 IDE）、金融/法律/医药零幻觉审计、Kimi Slides 与 3D Make。
+> **版本 v1.0.0 · 更新于 2026年12月29日**
+> 聚焦百万字中文与专业文档深读、高性价比开源私有化部署，涵盖 Kimi K3.1 Pro、Kimi Code（CLI/Web/ACP 跨 IDE）、金融/法律/医药零幻觉审计、Kimi PPT、网页版 3D Make 折叠台灯实战与开放平台 API。
 >
 > 本指南为 [pmer.cn](https://pmer.cn) 主理人 Hunk Wu（[@ai_pmer](https://x.com/ai_pmer)）独立编写的开源工程实战手册，非官方出版物。
 
@@ -19,10 +19,11 @@
 - [Ch.04 MoonViT-V2 视觉工程流：录屏诊断、Figma 还原与前端精修](./kimi/ch04_moonvit_video_figma.md)
 - [Ch.05 金融投研与量化工程实战：百万 Token 财报审计与自动建模](./kimi/ch05_finance_audit_modeling.md)
 - [Ch.06 法律合规与生物医药实战：超长文献交叉推理与零幻觉引用校验](./kimi/ch06_legal_medical_citations.md)
-- [Ch.07 从原始数据到路演级交付：Kimi Slides 智能演示工程流](./kimi/ch07_kimi_slides_decks.md)
-- [Ch.08 空间智能与 3D Make 实战：从 Web 3D 交互、Blender 到 FreeCAD 机械装配](./kimi/ch08_3d_make_blender_freecad.md)
+- [Ch.07 Kimi PPT 实战 · 把 12 份试用反馈做成四页评审稿](./kimi/ch07_kimi_slides_decks.md)
+- [Ch.08 网页版 3D Make 实战 · 做一盏能折叠的台灯](./kimi/ch08_3d_make_blender_freecad.md)
 - [Ch.09 政企合规与商业化落地：vLLM / SGLang 私有化部署与垂直 Agent 产品化](./kimi/ch09_vllm_self_hosting_saas.md)
 - [Ch.10 2026 前沿瞭望：四模型混合军团协同策略与官方情报追踪](./kimi/ch10_four_agent_hybrid_frontier.md)
+- [Ch.11 Kimi API 开放平台实战 · 长文档里，哪一句才是验收标准？](./kimi/ch11_open_platform.md)
 
 ---
 
@@ -51,8 +52,8 @@
 
 [Read Online (book.pmer.cn/en/kimi/)](https://book.pmer.cn/en/kimi/) | [Download English PDF](./kimi_blue_book_en.pdf) | [Download Chinese PDF](./kimi_blue_book_zh.pdf) | [Rules Generator](https://book.pmer.cn/en/generator)
 
-> **Version v1.0.0 · Verified November 26, 2026**  
-> Focuses on 1M-token deep document analysis, cost-effective open-weight self-hosting, Kimi Code CLI/Web/ACP IDE integration, finance/legal/medical citation gates, Slides, and 3D Make.
+> **Version v1.0.0 · Updated December 29, 2026**
+> Focuses on 1M-token deep document analysis, cost-effective open-weight self-hosting, Kimi Code CLI/Web/ACP IDE integration, finance/legal/medical citation checks, a folding lamp review in Kimi Slides and 3D Make, and the Kimi API.
 >
 > Independently authored by Hunk Wu ([pmer.cn](https://pmer.cn) / [@ai_pmer](https://x.com/ai_pmer)). Not affiliated with or endorsed by the model vendor.
 
@@ -64,10 +65,11 @@
 - [Ch.04 MoonViT-V2 Visual Engineering: Video-to-Fix & Figma MCP Fidelity](./en/kimi/ch04_moonvit_video_figma.md)
 - [Ch.05 Financial Research & Modeling: 1M-Context Audits & Formula Spreadsheets](./en/kimi/ch05_finance_audit_modeling.md)
 - [Ch.06 Legal Compliance & Biomedical Evidence: Zero-Hallucination Citation Gates](./en/kimi/ch06_legal_medical_citations.md)
-- [Ch.07 Executive Delivery with Kimi Slides: Structured Data to Editable `.pptx`](./en/kimi/ch07_kimi_slides_decks.md)
-- [Ch.08 Spatial Coding & 3D Make: Three.js, Headless Blender & Parametric FreeCAD](./en/kimi/ch08_3d_make_blender_freecad.md)
+- [Ch.07 Kimi Slides · Turn 12 responses into a four-slide review](./en/kimi/ch07_kimi_slides_decks.md)
+- [Ch.08 3D Make on the web · Build a folding desk lamp](./en/kimi/ch08_3d_make_blender_freecad.md)
 - [Ch.09 Enterprise Self-Hosting with vLLM / SGLang & Vertical Agent SaaS](./en/kimi/ch09_vllm_self_hosting_saas.md)
 - [Ch.10 2026 Frontier Finale: Four-Agent Hybrid Strategy & Official Tracking](./en/kimi/ch10_four_agent_hybrid_frontier.md)
+- [Ch.11 Kimi API in practice · Which line in a long brief defines acceptance?](./en/kimi/ch11_open_platform.md)
 
 ## Companion Kits & Resources
 
